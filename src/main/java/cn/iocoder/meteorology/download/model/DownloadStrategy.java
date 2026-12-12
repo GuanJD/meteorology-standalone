@@ -46,4 +46,7 @@ public class DownloadStrategy implements Serializable {
 
     private String operatorName;
 
+    /** 下次执行时间（由服务层计算，仅用于前端展示） */
+    private String nextExecTime;
+
 }

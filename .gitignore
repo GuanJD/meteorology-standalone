@@ -2,6 +2,22 @@ target/
 *.class
 *.log
 .idea/
+.openidea/
 *.iml
 .DS_Store
 .vscode/
+
+# 运行期数据（H2 数据库、下载的气象文件、分析报告）
+data/
+logs/
+
+# 前端
+web/node_modules/
+web/dist/
+web/.vite/
+npm-debug.log*
+yarn-error.log*
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
